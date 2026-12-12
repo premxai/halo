@@ -106,7 +106,8 @@ partner:
 # 7. Which submission is judged, and the rest
 # ------------------------------------------------------------------------------------------------------------
 final_review: true
-trajectories: []
+trajectories:
+  - "competition/trajectories.tar.gz"
 builds_on:
   - "https://github.com/whitecircle/halo"
   - "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16"
