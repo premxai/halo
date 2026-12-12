@@ -1,0 +1,77 @@
+{
+  "claude_opus_5_5": {
+    "label": "sft80k-worldtop4_vs_anthropic/claude-opus-5.5",
+    "agent": "sft80k-worldtop4",
+    "opponent": "anthropic/claude-opus-5.5",
+    "n_battles": 10,
+    "wins": 9,
+    "losses": 1,
+    "ties": 0,
+    "win_rate": 0.9,
+    "win_rate_ci95": [
+      0.5958,
+      0.9821
+    ],
+    "avg_turns": 50.3,
+    "strict_legal_rate": 0.9962,
+    "parsed_legal_rate": 0.9981,
+    "fallback_rate": 0.0019,
+    "wall_seconds": 1758.32,
+    "seed": 42
+  },
+  "gpt_6_2_sol": {
+    "label": "sft80k-worldtop4_vs_openai/gpt-6.2-sol",
+    "agent": "sft80k-worldtop4",
+    "opponent": "openai/gpt-6.2-sol",
+    "n_battles": 10,
+    "wins": 1,
+    "losses": 9,
+    "ties": 0,
+    "win_rate": 0.1,
+    "win_rate_ci95": [
+      0.0179,
+      0.4042
+    ],
+    "avg_turns": 63.8,
+    "strict_legal_rate": 0.991,
+    "parsed_legal_rate": 0.997,
+    "fallback_rate": 0.003,
+    "wall_seconds": 2046.33,
+    "seed": 42
+  },
+  "claude_fable_5_2": {
+    "label": "sft80k-worldtop4_vs_anthropic/claude-fable-5.2",
+    "agent": "sft80k-worldtop4",
+    "opponent": "anthropic/claude-fable-5.2",
+    "n_battles": 10,
+    "wins": 10,
+    "losses": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "win_rate_ci95": [
+      0.7225,
+      1.0
+    ],
+    "avg_turns": 68.7,
+    "strict_legal_rate": 1.0,
+    "parsed_legal_rate": 1.0,
+    "fallback_rate": 0.0,
+    "wall_seconds": 2712.7,
+    "seed": 42
+  },
+  "gemini_4_neon": {
+    "label": "sft80k-worldtop4_vs_google/gemini-4-neon",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "google/gemini-4-neon",
+    "n_battles": 9,
+    "wins": 2,
+    "losses": 7,
+    "ties": 0,
+    "win_rate": 0.2222,
+    "avg_turns": 62.89,
+    "strict_legal_rate": 0.996,
+    "parsed_legal_rate": 0.998,
+    "fallback_rate": 0.002,
+    "seed": 42
+  }
+}

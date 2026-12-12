@@ -1,0 +1,94 @@
+{
+  "base": {
+    "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "seeds": [
+      42,
+      142,
+      242
+    ],
+    "n_offline_per_seed": 200,
+    "mean_top1_gm_acc": 0.1517,
+    "std_top1_gm_acc": 0.034,
+    "mean_move_acc": 0.1631,
+    "mean_switch_acc": 0.1261,
+    "mean_strict_format_rate": 0.5817,
+    "per_seed": [
+      {
+        "seed": 42,
+        "n_samples": 200,
+        "top1_gm_acc": 0.19,
+        "move_acc": 0.2015,
+        "switch_acc": 0.1667,
+        "strict_format_rate": 0.6,
+        "parsed_legal_rate": 0.995,
+        "wall_seconds": 45.74
+      },
+      {
+        "seed": 142,
+        "n_samples": 200,
+        "top1_gm_acc": 0.14,
+        "move_acc": 0.146,
+        "switch_acc": 0.127,
+        "strict_format_rate": 0.565,
+        "parsed_legal_rate": 0.99,
+        "wall_seconds": 28.56
+      },
+      {
+        "seed": 242,
+        "n_samples": 200,
+        "top1_gm_acc": 0.125,
+        "move_acc": 0.1418,
+        "switch_acc": 0.0847,
+        "strict_format_rate": 0.58,
+        "parsed_legal_rate": 0.98,
+        "wall_seconds": 28.29
+      }
+    ]
+  },
+  "champion": {
+    "model": "/vol/checkpoints/sft80k-ministral3-8b-gen1ou/checkpoint-2450",
+    "seeds": [
+      42,
+      142,
+      242
+    ],
+    "n_offline_per_seed": 200,
+    "mean_top1_gm_acc": 0.535,
+    "std_top1_gm_acc": 0.0132,
+    "mean_move_acc": 0.5973,
+    "mean_switch_acc": 0.3983,
+    "mean_strict_format_rate": 1.0,
+    "per_seed": [
+      {
+        "seed": 42,
+        "n_samples": 200,
+        "top1_gm_acc": 0.55,
+        "move_acc": 0.6119,
+        "switch_acc": 0.4242,
+        "strict_format_rate": 1.0,
+        "parsed_legal_rate": 1.0,
+        "wall_seconds": 22.85
+      },
+      {
+        "seed": 142,
+        "n_samples": 200,
+        "top1_gm_acc": 0.53,
+        "move_acc": 0.5985,
+        "switch_acc": 0.381,
+        "strict_format_rate": 1.0,
+        "parsed_legal_rate": 1.0,
+        "wall_seconds": 15.16
+      },
+      {
+        "seed": 242,
+        "n_samples": 200,
+        "top1_gm_acc": 0.525,
+        "move_acc": 0.5816,
+        "switch_acc": 0.3898,
+        "strict_format_rate": 1.0,
+        "parsed_legal_rate": 1.0,
+        "wall_seconds": 14.75
+      }
+    ]
+  }
+}

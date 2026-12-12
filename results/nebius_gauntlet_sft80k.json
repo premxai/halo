@@ -1,0 +1,77 @@
+{
+  "qwen3_30b_a3b": {
+    "label": "sft80k-ministral3-8b_vs_Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "n_battles": 20,
+    "wins": 20,
+    "losses": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "win_rate_ci95": [
+      0.8389,
+      1.0
+    ],
+    "avg_turns": 37.6,
+    "strict_legal_rate": 0.9948,
+    "parsed_legal_rate": 0.9961,
+    "fallback_rate": 0.0039,
+    "wall_seconds": 561.67,
+    "seed": 42
+  },
+  "gemma_3_27b": {
+    "label": "sft80k-ministral3-8b_vs_google/gemma-3-27b-it",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "google/gemma-3-27b-it",
+    "n_battles": 20,
+    "wins": 19,
+    "losses": 1,
+    "ties": 0,
+    "win_rate": 0.95,
+    "win_rate_ci95": [
+      0.7639,
+      0.9911
+    ],
+    "avg_turns": 45.65,
+    "strict_legal_rate": 0.9891,
+    "parsed_legal_rate": 0.9902,
+    "fallback_rate": 0.0098,
+    "wall_seconds": 845.72,
+    "seed": 42
+  },
+  "hermes_4_405b": {
+    "label": "sft80k-ministral3-8b_vs_NousResearch/Hermes-4-405B",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "NousResearch/Hermes-4-405B",
+    "n_battles": 20,
+    "wins": 20,
+    "losses": 0,
+    "ties": 0,
+    "win_rate": 1.0,
+    "win_rate_ci95": [
+      0.8389,
+      1.0
+    ],
+    "avg_turns": 43.6,
+    "strict_legal_rate": 1.0,
+    "parsed_legal_rate": 1.0,
+    "fallback_rate": 0.0,
+    "wall_seconds": 2667.54,
+    "seed": 42
+  },
+  "deepseek_v4_pro": {
+    "label": "sft80k-ministral3-8b_vs_deepseek-ai/DeepSeek-V4-Pro-0813",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "n_battles": 10,
+    "wins": 8,
+    "losses": 2,
+    "ties": 0,
+    "win_rate": 0.8,
+    "avg_turns": 58.1,
+    "strict_legal_rate": 0.995,
+    "parsed_legal_rate": 0.995,
+    "fallback_rate": 0.005,
+    "seed": 42
+  }
+}

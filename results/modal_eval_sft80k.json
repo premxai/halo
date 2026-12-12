@@ -1,0 +1,92 @@
+{
+  "offline": {
+    "label": "sft80k-ministral3-8b",
+    "n_samples": 200,
+    "top1_gm_acc": 0.52,
+    "move_acc": 0.5659,
+    "switch_acc": 0.4366,
+    "strict_format_rate": 1.0,
+    "parsed_legal_rate": 1.0,
+    "wall_seconds": 25.18
+  },
+  "live_sft80k-ministral3-8b_vs_simple": {
+    "label": "sft80k-ministral3-8b_vs_simple",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "simple",
+    "n_battles": 40,
+    "wins": 31,
+    "losses": 9,
+    "ties": 0,
+    "win_rate": 0.775,
+    "win_rate_ci95": [
+      0.625,
+      0.8768
+    ],
+    "avg_turns": 39.4,
+    "strict_legal_rate": 0.9982,
+    "parsed_legal_rate": 0.9994,
+    "fallback_rate": 0.0006,
+    "wall_seconds": 385.64,
+    "seed": 42
+  },
+  "live_sft80k-ministral3-8b_vs_gen1_heuristic": {
+    "label": "sft80k-ministral3-8b_vs_gen1_heuristic",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "gen1_heuristic",
+    "n_battles": 40,
+    "wins": 27,
+    "losses": 13,
+    "ties": 0,
+    "win_rate": 0.675,
+    "win_rate_ci95": [
+      0.5202,
+      0.7992
+    ],
+    "avg_turns": 56.23,
+    "strict_legal_rate": 0.9979,
+    "parsed_legal_rate": 0.9987,
+    "fallback_rate": 0.0013,
+    "wall_seconds": 522.9,
+    "seed": 42
+  },
+  "live_sft80k-ministral3-8b_vs_gemini3flash": {
+    "label": "sft80k-ministral3-8b_vs_google/gemini-3-flash-preview",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "google/gemini-3-flash-preview",
+    "n_battles": 20,
+    "wins": 12,
+    "losses": 7,
+    "ties": 1,
+    "win_rate": 0.6,
+    "win_rate_ci95": [
+      0.3866,
+      0.7812
+    ],
+    "avg_turns": 101.55,
+    "strict_legal_rate": 0.9985,
+    "parsed_legal_rate": 0.9985,
+    "fallback_rate": 0.0015,
+    "wall_seconds": 1488.52,
+    "seed": 42
+  },
+  "live_sft80k-ministral3-8b_vs_max_power": {
+    "label": "sft80k-ministral3-8b_vs_max_power",
+    "agent": "sft80k-ministral3-8b",
+    "opponent": "max_power",
+    "n_battles": 40,
+    "wins": 35,
+    "losses": 5,
+    "ties": 0,
+    "win_rate": 0.875,
+    "win_rate_ci95": [
+      0.7389,
+      0.9454
+    ],
+    "avg_turns": 34.83,
+    "strict_legal_rate": 0.9986,
+    "parsed_legal_rate": 0.9993,
+    "fallback_rate": 0.0007,
+    "wall_seconds": 246.55,
+    "seed": 42
+  }
+}
